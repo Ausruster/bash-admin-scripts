@@ -1,6 +1,6 @@
 #!/bin/bash
 name="Gemmi"
-server="Minecraft"
+server="Valheim"
 echo "Hallo $name, dein $server-Server ist bereit."
 heute=$(date +%F)
 size=$(du -sh $1 | awk '{print $1}')
