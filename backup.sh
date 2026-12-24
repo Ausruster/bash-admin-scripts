@@ -12,7 +12,7 @@ done
 }
 
 fehler() {
-	echo "[$logdatum] Fehler $1" | tee -a  "$log"
+	echo "[$logdatum] Fehler: $1" | tee -a  "$log"
 	if [ -n "$2" ]; then
 		echo "$2"
 	fi
@@ -48,7 +48,7 @@ if tar -czf "$archive" -C "$eltern" "$name"; then
 	loechen
 else
 	rm -f "$archive"
-	fehler ": Backup fehlgeschlagen!"
+	fehler "Backup fehlgeschlagen!"
 	
 fi 
 }
