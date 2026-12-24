@@ -48,7 +48,7 @@ if tar -czf "$archive" -C "$eltern" "$name"; then
 	loechen
 else
 	rm -f "$archive"
-	fehler "FEHLER: Backup fehlgeschlagen!"
+	fehler ": Backup fehlgeschlagen!"
 	
 fi 
 }
